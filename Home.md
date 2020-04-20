@@ -1,6 +1,25 @@
 Welcome to the ConundrumHunt wiki!
 
-ConundrumHunt is a words scramble and Minecraft item hunt game. Games mostly last between 3 and 10 minutes. 
+ConundrumHunt is a word scramble and Minecraft item hunt game. Games mostly last between 3 and 10 minutes. 
 The first part of the game requires you to unscramble the 9 letters into a word. Once you have the correct solution you will be free to hunt down Minecraft items whose item name contains the letters of the conundrum word.
 Each letter of the alphabet has one of four configurations, allowing you to make the game easier or harder.
 The four settings are FIRST, SECOND, ANY or WILDCARD.
+ FIRST - match the first letter in any of the FIRST TWO Minecraft item name words                  
+         e.g. MILK_BUCKET can be used for M or B                                                   
+         e.g. BLACK_CONCRETE_POWDER can be used for B or C (BUT NOT P)                             
+                                                                                                   
+ SECOND - match the second letter in any of the FIRST TWO Minecraft item name words                
+         e.g. BLAST_FURNACE can be used for L or U                                                 
+         e.g. BRAIN_CORAL_BLOCK can be used for R or O (BUT NOT L)                                 
+                                                                                                   
+ ANY - match any letter in any of the Minecraft item name words                                    
+         e.g. LILY_PAD can be used for all letters within lily & pad                               
+             WHITE_CONCRETE_POWDER can be used for all letters within white, concrete & powder     
+                                                                                                   
+ WILDCARD - automatic match for any letter when using a wildcard item (these items set in wildcards config file)              
+      LETTERS SET TO WILDCARD WILL ALSO CHECK FIRST & SECOND LETTER     
+There is a configurable limit to the amount of wildcard items that can be used.However, the following uses of wildcard items won't count towards the wildcard limit
+1. wildcard items used on letters set to wildcard (in lettersConfig file)
+2. wildcard items used to match on first letter when the letter is set to first (in lettersConfig file)
+3. wildcard items used on match on second letter when the letter is set to second (in lettersConfig file)
+4. wildcard items used on match on any letter when the letter is set to any (in lettersConfig file)
