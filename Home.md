@@ -20,8 +20,13 @@ ANY - match any letter in any of the Minecraft item name words
 WILDCARD - automatic match for any letter when using a wildcard item (these items set in wildcards config file)              
            LETTERS SET TO WILDCARD WILL ALSO CHECK FIRST & SECOND LETTER     
 
-There is a configurable limit to the amount of wildcard items that can be used.However, the following uses of wildcard items won't count towards the wildcard limit
+There is a configurable limit to the amount of wildcard items that can be used. However, the following uses of wildcard items won't count towards the wildcard limit
 1. wildcard items used on letters set to wildcard (in lettersConfig file)
 2. wildcard items used to match on first letter when the letter is set to first (in lettersConfig file)
 3. wildcard items used on match on second letter when the letter is set to second (in lettersConfig file)
 4. wildcard items used on match on any letter when the letter is set to any (in lettersConfig file)
+
+Playing the game:
+Right click the provided Beacon to bring up the game board. Whilst solving the conundrum you can move the letter tiles around. Once solved those letters will be locked.
+To answer the conundrum type the command /con CONUNDRUM (if the answer is CONUNDRUM).
+Take a look around from your platform and jump off (fall damage is negated) and start collecting items. Place your matching items below the letter (hover over each letter to see the configuration setting for that letter). Close the game board and reopen to check your progress. Redstone and Redstone Blocks will flag an ummatched or banned pairing. Again, hover over the Redstone item for more info.
