@@ -32,5 +32,8 @@ To answer the conundrum type the command /con CONUNDRUM (if the answer is CONUND
 Take a look around from your platform and jump off (fall damage is negated) and start collecting items. Place your matching items below the letter (hover over each letter to see the configuration setting for that letter). Close the game board and reopen to check your progress. Redstone and Redstone Blocks will flag an ummatched or banned pairing. Again, hover over the Redstone item for more info.
 When you have matched all letters close and reopen the game board to update and win the game.
 
+Commands:
+type /ch help to see the list of commands
+
 Configuration:
 The configuration files have a lot of options and are explained in their headers so take a look after starting up the mod at which point they will be copied over. Be sure when altering Minecraft item names they are valid.
