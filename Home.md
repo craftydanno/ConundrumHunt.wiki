@@ -35,6 +35,20 @@ When you have matched all letters close and reopen the game board to update and 
 
 Commands:
 type /ch help to see the list of commands
-
+/ch help - shows the help menu
+/ch setup - setup a game of Conundrum Hunt
+/ch join - join the game
+/ch begin - start the game usable only by the person who setup the game
+/ch players - view the players who have joined
+/ch leave - leave the game
+/ch end - prematurely end the game usable only by the person who setup the game
+/ch view [PLAYERNAME] - see the board of another player
+/ch up - elevate yourself for a better view
+/ch wc - view the wildcard items
+/ch surrender - give up and start receiving hints usable only by the person who setup the game
+/ch gb - give yourself a new beacon
+/con [SOLUTION] - enter your solution for the conundrum
+/ch ad [player] [3 or 5] - usable only by the person who setup the game to give players a 3 or 5 letter head start
+/ch clearscores - reset games won to 0, displayed it player tab menu
 Configuration:
 The configuration files have a lot of options and are explained in their headers so take a look after starting up the mod at which point they will be copied over. Be sure when altering Minecraft item names they are valid.
