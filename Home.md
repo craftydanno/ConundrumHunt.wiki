@@ -1,6 +1,6 @@
 Welcome to the ConundrumHunt wiki!
 
-ConundrumHunt is a word scramble and Minecraft item hunt game. Games mostly last between 3 and 8 minutes. 
+ConundrumHunt is a word scramble and Minecraft item hunt game. Games mostly last between 3 and 8 minutes (with buffs and gifted tools). 
 The first part of the game requires you to unscramble the 9 letters into a word. Once you have the correct solution you will be free to hunt down Minecraft items whose item name contains the letters of the conundrum word.
 Each letter of the alphabet has one of four configurations, allowing you to make the game easier or harder.
 The four settings are FIRST, SECOND, ANY or WILDCARD.
@@ -29,7 +29,8 @@ There is a configurable limit to the amount of wildcard items that can be used. 
 Playing the game:
 Right click the provided Beacon to bring up the game board. Whilst solving the conundrum you can move the letter tiles around. Once solved those letters will be locked.
 To answer the conundrum type the command /con CONUNDRUM (if the answer is CONUNDRUM).
-Take a look around from your platform and jump off (fall damage is negated) and start collecting items. Place your matching items below the letter (hover over each letter to see the configuration setting for that letter). Close the game board and reopen to check your progress. Redstone and Redstone Blocks will flag an ummatched or banned pairing. Again, hover over the Redstone item for more info.
+Take a look around from your platform and jump off (fall damage is negated) and start collecting items. Place your matching items below the letter (hover over each letter to see the configuration setting for that letter). Close the game board and reopen by right clicking the beacon to check your progress. Redstone and Redstone Blocks will flag an ummatched or banned pairing. Again, hover over the Redstone item for more info. 
+Emeralds denote a match, diamonds denote a wildcard match and a diamond block denotes matching a wildcard letter with a wildcard item.
 When you have matched all letters close and reopen the game board to update and win the game.
 
 Commands:
