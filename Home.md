@@ -23,8 +23,8 @@ WILDCARD - automatic match for any letter when using a wildcard item (these item
 There is a configurable limit to the amount of wildcard items that can be used. However, the following uses of wildcard items won't count towards the wildcard limit
 1. wildcard items used on letters set to wildcard (in lettersConfig file)
 2. wildcard items used to match on first letter when the letter is set to first (in lettersConfig file)
-3. wildcard items used on match on second letter when the letter is set to second (in lettersConfig file)
-4. wildcard items used on match on any letter when the letter is set to any (in lettersConfig file)
+3. wildcard items used to match on second letter when the letter is set to second (in lettersConfig file)
+4. wildcard items used to match on any letter when the letter is set to any (in lettersConfig file)
 
 Playing the game:
 Right click the provided Beacon to bring up the game board. Whilst solving the conundrum you can move the letter tiles around. Once solved those letters will be locked.
